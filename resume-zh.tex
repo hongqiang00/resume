@@ -1,0 +1,205 @@
+%%
+%% Copyright (c) 2018-2020 Weitian LI <wt@liwt.net>
+%% CC BY 4.0 License
+%%
+%% Created: 2018-04-11
+%%
+
+% Chinese version
+\documentclass[zh]{resume}
+
+% File information shown at the footer of the last page
+\fileinfo{%
+  \faCopyright{} 2025--2026,Hongqiang QU \hspace{0.5em}
+  \creativecommons{by}{4.0} \hspace{0.5em}
+  \githublink{hongqiang00}{resume} \hspace{0.5em}
+  \faEdit{} \today
+}
+
+\name{红强}{瞿}
+
+\keywords{BSD, Linux, Programming, Python, C, Shell, DevOps, SysAdmin}
+
+% \tagline{\texorpdfstring{\icon{\faBinoculars} }{}<position-to-look-for>}
+% \tagline{<current-position>}
+
+% \photo[
+%   shape=<circular|square>,    % default is circular
+%   position=<left|right>,      % default is left
+% ]{<width>}{<filename>}
+% Example:
+% \photo[shape=square]{5.5em}{photo}
+\hypersetup{breaklinks=true}
+\profile{
+  \mobile{187-1356-2097}
+  \email{qu\_personal@163.com}
+  \github{hongqiang00} \\
+  \university{燕山大学}
+  \degree{人工智能 \textbullet 硕士}
+  \birthday{2000-11-08}
+  \address{湖北利川}
+  % Custom information:
+  % \icontext{<icon>}{<text>}
+  % \iconlink{<icon>}{<link>}{<text>}
+}
+
+\usepackage{seqsplit}
+\begin{document}
+\makeheader
+
+%======================================================================
+% Summary & Objectives
+%======================================================================
+\begin{abstract}
+人工智能专业（机器人方向）硕士研究生，有扎实的编程，数学与统计学基础，擅长数据建模与分析，
+热衷计算机和网络技术，有两年的Linux使用经验，熟练掌握Python，C/C++编程
+\end{abstract}
+
+%======================================================================
+\sectionTitle{技能和语言}{\faWrench}
+%======================================================================
+\begin{competences}
+  % \comptence{操作系统}{%
+  %   \icon{\faLinux} Linux （2 年）
+  %   % \icon{\faFreebsd} DragonFly BSD \& FreeBSD （7 年）
+  % }
+  \comptence{编程}{%
+  Python，C/C++
+  }
+  \comptence{工具}{%
+  \icon{\faLinux} Linux，ROS，SSH，Git，Docker，CMake，Vi，Postman
+  }
+  % \comptence{数据分析}{%
+  %   R, Pandas; Matplotlib, ggplot2; Keras, Scikit-learn
+  % }
+  \comptence{其它}{%
+      学术写作与发表，机器人仿真 (ROS/Gazebo)，点云处理 
+  }
+  \comptence{\icon{\faLanguage} 语言}{
+    \textbf{英语}   CET--6
+  }
+\end{competences}
+
+%======================================================================
+\sectionTitle{教育背景}{\faGraduationCap}
+%======================================================================
+\begin{educations}
+  \education%
+    {2023.09}%
+    [2026.06]%
+    {燕山大学}%
+    {电气工程学院}%
+    {人工智能}%
+    {硕士}%
+    {主修课程：机器人学、矩阵分析、最优化理论}
+
+  % \separator{0.5ex}
+  \education%
+    {2019.09}%
+    [2023.06]%
+    {燕山大学}%
+    {电气工程学院}%
+    {自动化}%
+    {学士}%
+    {主修课程：自动控制原理、操作系统、计算机网络}
+\end{educations}
+
+%======================================================================
+% \sectionTitle{计算机技能}{\faCogs}
+% %======================================================================
+% \begin{itemize}
+%   \item DragonFly BSD 操作系统开发者：
+%     200+ 代码提交；内核以及系统工具；
+%     在邮件列表和 IRC 频道交流和回答问题
+%   \item 使用 Ansible 管理 VPS，部署个人域名邮箱、权威 DNS、网站、Git、IRC 等服务
+%   \item 搭建并管理课题组的工作站、计算集群（4 节点）和网络设备
+%   \item 参与配置和测试上海天文台的 SKA 高性能计算集群原型机
+%     （1 管理节点 + 1 存储节点 + 4 计算节点）
+%   \item 设计并开发了\enquote{2014 第一届中国—新西兰联合 SKA 暑期学校}的整个网站
+%     （Django, Bootstrap, jQuery）
+% \end{itemize}
+
+%======================================================================
+\sectionTitle{个人项目}{\faCode}
+%======================================================================
+\begin{itemize}
+  \item 留学招生邮件自动提取与入库系统:
+    (Python)
+    | 西岸未来教育科技（北京）有限公司 | 2025.05 - 2025.06
+    \begin{itemize}
+      \item[\textbullet] \emph{项目描述}：设计并实现一个自动化系统，用于实时处理多个邮箱账户的招生邮件，提取关键信息并写入招生数据库，替代人工操作
+      \item[\textbullet] \emph{核心职责与成果}：独立完成基于Python的多邮箱实时监控系统，利用imaplib实现多账户并发邮件抓取，
+      精准提取申请人姓名、联系方式、意向国家等关键信息，通过API高效同步至后端数据库。采用多线程架构提升处理性能，日均处理峰值达6000封邮件，数据准确率高。
+      系统成功部署于甲方服务器，通过稳定性测试并正式上线，全面替代人工操作，获甲方认可并签署验收
+    \end{itemize}
+  % \item \link{https://github.com/liweitianux/dfly-update}{\texttt{dfly-update}}:
+  %   (Shell)
+  %   DragonFly BSD 系统更新程序
+  % \item \link{https://github.com/liweitianux/openrcs}{\texttt{openrcs}}:
+  %   (C)
+  %   改进 \texttt{OpenBSD RCS}，使其与 \texttt{GNU RCS} 足够兼容
+  % \item \link{https://github.com/liweitianux/fg21sim}{\texttt{fg21sim}}:
+  %   (Python)
+  %   模拟低频射电天空图像
+  % \item \link{https://github.com/liweitianux/cdae-eor}{\texttt{cdae-eor}}:
+  %   (Python, Keras)
+  %   使用卷积去噪自动编码器（CDAE）分离宇宙再电离（EoR）信号
+  % \item \link{https://github.com/liweitianux/chandra-acis-analysis}{\texttt{chandra-acis-analysis}}:
+  %   (Python, Shell, Tcl)
+  %   X~射线天文观测数据的半自动化分析程序
+  % \item \link{https://github.com/liweitianux/resume}{\texttt{resume}}:
+  %   (\LaTeX)
+  %   \emph{此简历}的模板和源文件
+\end{itemize}
+
+%======================================================================
+\sectionTitle{科研成果}{\faAtom}
+%======================================================================
+\begin{itemize}
+  \item 基于机器人抓取的完整物品高斯三维模型重建 | 导师：张营 | 2024.09 - 至今
+    \begin{itemize}
+    \item[\textbullet] \emph{研究内容}：为解决单视角三维重建中的遮挡问题，提出一种融合多场景信息的完整重建方法。利用机器人抓取并旋转物体，获取多视角RGB图像，分别重建抓取视角和桌面摆放视角的三维高斯模型
+    \item[\textbullet] \emph{研究成果}：作为第二作者，相关论文正在投稿于TCSVT
+    \end{itemize}
+    % \item 开发程序实现~X~射线天文观测数据的半自动化分析：
+    % \link{https://github.com/liweitianux/chandra-acis-analysis}{\texttt{chandra-acis-analysis}}
+  \item 基于SAM分割模型的物品点云重建与配准 | 导师：张营 | 2023.09 - 2024.09
+    \begin{itemize}
+    \item[\textbullet] \emph{研究内容}：利用RGB-D相机获取深度图像，引入Segment Anything Model (SAM)进行高精度图像分割，以精确提取目标物品的点云数据，并实现多视角点云的配准
+    \item[\textbullet] \emph{研究成果}：作为第一作者，在中国自动化大会（CAC 2024）发表\link{https://ieeexplore.ieee.org/document/10864981}{会议论文一篇}
+    % \link{https://ieeexplore.ieee.org/document/10864981}{DOI:\texttt{\seqsplit{10.1109/CAC63892.2024.10864981}}}。
+    \end{itemize}
+  % \item 发表 2 篇第一作者以及 8 篇合作者 SCI 论文
+\end{itemize}
+
+%======================================================================
+\sectionTitle{实习经历}{\faBriefcase}
+%======================================================================
+\begin{experiences}
+  \experience%
+    [2023.06]%
+    {2023.09}%
+    {数据工程师（Python, Requests, BS4） @ 北京美思创教育科技有限公司（初创公司）}%
+    [\begin{itemize}
+      \item 独立负责招生数据的整理与分析，编写Python脚本实现数据自动化处理，提升办公效率
+      \item 参与电话销售工作，锻炼了沟通能力
+    \end{itemize}]
+
+  % \separator{0.5ex}
+%   \experience%
+%     [2013.07]%
+%     {2013.09}%
+%     {网站开发 @ 97 随访（初创公司）}%
+%     [\begin{itemize}
+%       \item 后端开发（Django），完成用户注册、数据存储和搜索等功能
+%       \item 前端开发（jQuery, AJAX），对患者各项指标随时间的变化进行可视化
+%     \end{itemize}]
+\end{experiences}
+
+\sectionTitle{获奖情况}{\faTrophy}
+\begin{itemize}
+  \item 第十六届“中国电机工程学会杯”全国大学生电工数学建模竞赛 三等奖 (2024.08)
+  \item 国家一等奖学金 (2023.10)
+  \item 第十二届蓝桥杯全国软件和信息技术专业人才大赛全国总决赛 EDA设计与开发大学组 三等奖 (2021.06)
+\end{itemize}
+\end{document}

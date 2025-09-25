@@ -265,6 +265,7 @@
 % ]{<width>}{<filename>}
 \define@key{photo}{shape}{\def\@photo@shape{#1}}
 \define@key{photo}{position}{\def\@photo@position{#1}}
+\define@key{photo}{height}{\def\@photo@height{#1}}
 \NewDocumentCommand{\photo}{
   O{shape=circular, position=left}
   m m
@@ -275,7 +276,7 @@
     \begin{minipage}{\@photo@width}
       \ifdefstring{\@photo@shape}{square}{%
         \tikz\path[fill overzoom image={#3}]
-          rectangle (\linewidth, \linewidth);% (suppress blank)
+          rectangle (\linewidth, \@photo@height);% (suppress blank)
       }{%
         \tikz\path[fill overzoom image={#3}]
           circle[radius=0.5\linewidth];% (suppress blank)
